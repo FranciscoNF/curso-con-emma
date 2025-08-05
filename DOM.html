@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+    <style>
+        :root{
+            --yellow-color: yellow;
+            --dark-color: black;
+        }
+   
+        .cards {
+        border: thin-solid var(--dark-color);
+        padding: 1rem;
+        }
+
+
+        .card {
+         display: inline-block;
+         background-color: var(--dark-color);
+         color: var(--yellow-color);
+        }
+
+        .card figcaption {
+        padding: 1rem;
+        }
+
+        .rotate-45 {
+            transform: rotate(45deg);
+        }
+
+        .rotate-135 {
+            transform: rotate(135deg);
+        }
+
+        .opacity-80 {
+            opacity:.8;
+        }
+
+        .sepia {
+            filter: sepia(1);
+        } 
+        
+        .eventos-flujo div {
+            padding: 4rem;
+            font-size: 2rem;
+            text-align: center;
+        }
+
+
+        .uno {
+        background-color: yellow;    
+        }
+
+
+        .dos {
+        background-color: gold;    
+        }
+
+
+        .tres {
+        background-color: lightyellow;    
+        }
+    </style>
+</head>
+<body>
+<H1> Web API´S </H1>
+<H2> DOM: Document Object Model </H2>
+<h2> BOM: Browser Object Model </h2>
+<h2> CSSOM: CSS Object Model</h2>
+<h2> Web API`S </h2>
+<ul>
+    <li>Eventos</li>
+    <li>Forms</li>
+    <li>Ajax - Fetch</li>
+    <li>History</li>
+    <li>Web Storage</li>
+    <li>Geolocation</li>
+    <li>Drag & Drop</li>
+    <li>Index DB</li>
+    <li>Canvas</li>
+    <li>MatchMedia</li>
+    <li>etc...</li>
+ </ul>   
+<br>
+<hr>
+<br>
+<h3> Manejo del DOM </h3>
+<p id="que-es">
+ Lorem ipsum dolor sit amet, 
+ consectetur adipisicing elit. 
+ Nulla similique sint explicabo facilis id fugit voluptatibus, 
+ consectetur minima, quidem quae aliquid qui hic harum molestias libero repellendus? 
+ Totam, dignissimos neque!   
+</p>
+<nav id="menu">
+    <ul>
+        <li><a href="#"> Sección 1</a></li>
+        <li><a href="#"> Sección 2</a></li>
+        <li><a href="#"> Sección 3</a></li>
+        <li><a href="#"> Sección 4</a></li>
+        <li><a href="#"> Sección 5</a></li>
+    </ul>
+</nav>
+<input type="text" name="nombre" placeholder="Nombre">
+<a class="link-dom" href=" dom.html" style="background-color: yellow; color: black;" data-id="1" data-description="Document Object Model">DOM</a>
+<section class="cards">
+<figure class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSONCCFzlioOA51ZE9gpIPNU0Ct9_XijeZIzw&s" alt="FC Barcelona" width="200" height="200">
+<figcaption>FC Barcelona</figcaption>
+</figure>
+<figure class="card">
+<img src="https://assets-eu-01.kc-usercontent.com/1293c890-579f-01b7-8480-902cca7de55e/d145f6cb-94bc-4c63-8c30-644468746307/Comunicato-Ufficiale-19-20-OK-WebHP.png" alt="AC Milan" width="200" height="200">
+<figcaption>AC Milan</figcaption>
+</figure>
+<figure class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Manchester_City_FC_badge.svg/1200px-Manchester_City_FC_badge.svg.png" alt="City" width="200" height="200">
+<figcaption>Manchester City</figcaption>
+</figure>
+<figure class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Liverpool_FC.svg/1200px-Liverpool_FC.svg.png" alt="Liverpool" width="200" height="200">
+<figcaption>Liverpool FC</figcaption>
+</figure>
+<figure class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Paris_Saint-Germain_F.C..svg/1200px-Paris_Saint-Germain_F.C..svg.png" alt="PSG" width="200" height="200">
+<figcaption>Paris Saint-Germain</figcaption>
+</figure>
+</section>
+<template id="template-card">
+    <figure class="card">
+    <img src="" alt="" width="" height="">
+    <figcaption> </figcaption>
+    </figure>
+</template>
+<h3>Eventos en JavaScript</h3>
+<h4>Manejadores de Eventos</h4>
+<button onclick="holaMundo()">Evento con Atributo HTML</button>
+<br></br>
+<button id="evento-semantico">Evento con Manejador Semantico</button>
+<br></br>
+<button id="evento-multiple">Evento con Manejador Multiple</button>
+<br></br>
+<button id="evento-remover">Removiendo Eventos con Manejadores Multiples</button>
+<br>
+<br>
+<h4>Flujo de Eventos</h4>
+<section class="eventos-flujo">
+    <div class="uno">
+    1
+      <div class="dos">
+      2
+         <div class="tres">
+         3
+         <a href="https://jonmircha.com/" target="_blank" rel="noopener">jonmircha.com</a>
+         </div>
+       </div>
+    </div>
+</section>
+<h3 style="width: 2000px;">Manejo del BOM: Browser Object Model</h3>
+<button id="abrir-ventana">Abrir Ventana</button>
+<br><br>
+<button id="cerrar-ventana">Cerrar Ventana</button>
+<br><br>
+<button id="imprimir-ventana">Imprimir Ventana</button>
+<br><br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+    <script src="js/dom.js">
+    </script>
+</body>
+</html>
